@@ -109,7 +109,7 @@
   .pj-meta { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass-text); margin-top: auto; }
   .pj-link { margin-top: 10px; font-weight: 600; font-size: 0.95rem; }
   .pj-svg .pj-gl { stroke: var(--line); }
-  .pj-ax { font-family: var(--sans); font-size: 10px; fill: var(--muted); }
+  .pj-ax { font-family: var(--sans); font-size: 11px; fill: var(--muted); }
   .pj-axl { font-size: 12px; font-weight: 600; fill: var(--forest); }
   .pj-val { font-family: var(--sans); font-size: 12px; font-weight: 600; fill: var(--forest); }
   .pj-bar { fill: var(--c1); }
@@ -126,7 +126,7 @@
   .pj-spark svg { width: 100%; height: auto; display: block; overflow: visible; }
   .pj-spark .sp-line { fill: none; stroke: var(--c1); stroke-width: 2; stroke-linejoin: round; }
   .pj-spark .sp-nm { stroke: var(--forest); stroke-dasharray: 3 3; }
-  .pj-spark .sp-lab { font-family: var(--sans); font-size: 10px; fill: var(--muted); }
+  .pj-spark .sp-lab { font-family: var(--sans); font-size: 11px; fill: var(--muted); }
   .pj-spark .sp-end { fill: var(--forest); }
 
   @media (max-width: 720px) {
@@ -242,8 +242,8 @@
   .key i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
   .key i.ln { height: 2px; width: 14px; border-radius: 0; }
   .key i.dot { border-radius: 50%; }
-  .ax { font-family: var(--sans); font-size: 11px; fill: var(--muted); }
-  .ax-t { font-family: var(--sans); font-size: 11px; fill: var(--muted); font-weight: 600; }
+  .ax { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+  .ax-t { font-family: var(--sans); font-size: 12px; fill: var(--muted); font-weight: 600; }
   .gl { stroke: var(--line); stroke-width: 1; }
   .base { stroke: #b9c2b8; stroke-width: 1; }
   .dlab { font-family: var(--sans); font-size: 12px; fill: var(--ink); font-weight: 600; paint-order: stroke; stroke: var(--white); stroke-width: 3px; stroke-linejoin: round; }
@@ -277,7 +277,7 @@
   .cardx.feat { border: 1px solid var(--brass); }
   .deal-n { font-family: var(--serif); font-size: 2rem; color: var(--forest); line-height: 1.1; }
   .deal-l { font-size: 0.8rem; color: var(--muted); margin-bottom: 12px; }
-  .badge { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brass-text); background: #f3ecdf; padding: 3px 8px; border-radius: 2px; margin-bottom: 10px; }
+  .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brass-text); background: #f3ecdf; padding: 3px 8px; border-radius: 2px; margin-bottom: 10px; }
   .calc { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 14px; }
   .calc select { font: inherit; font-size: 0.95rem; padding: 6px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); color: var(--ink); }
   .calc-out { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
