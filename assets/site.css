@@ -349,7 +349,12 @@
   .pj-svg:not(.pj-w) .pj-val { font-size: 15px; }
 }
 /* Two narrow columns of cards: the pictures are as small as on a phone */
-@media (min-width: 721px) and (max-width: 900px) {
+@media (min-width: 721px) and (max-width: 800px) {
+  .pj-card .pj-w .pj-ax { font-size: 21px; }
+  .pj-card .pj-w .pj-val { font-size: 22px; }
+  .pj-card .pj-svg:not(.pj-w) .pj-ax, .pj-card .pj-spark .sp-lab { font-size: 15.5px; }
+}
+@media (min-width: 801px) and (max-width: 900px) {
   .pj-card .pj-w .pj-ax { font-size: 19px; }
   .pj-card .pj-w .pj-val { font-size: 20px; }
   .pj-card .pj-svg:not(.pj-w) .pj-ax, .pj-card .pj-spark .sp-lab { font-size: 14px; }
@@ -371,4 +376,10 @@
   .proj-fig .pj-w .pj-val, .proj-fig .pj-w .mp-lab { font-size: 10.5px; }
   .proj-fig .pj-svg:not(.pj-w) .pj-ax, .proj-fig .pj-svg:not(.pj-w) .pj-axl, .proj-fig .pj-spark .sp-lab { font-size: 6.5px; }
   .proj-fig .pj-svg:not(.pj-w) .pj-val { font-size: 7px; }
+}
+/* Very small phones */
+@media (max-width: 370px) {
+  .pj-card .pj-w .pj-ax { font-size: 22px; }
+  .pj-card .pj-w .pj-val { font-size: 23px; }
+  .pj-card .pj-svg:not(.pj-w) .pj-ax, .pj-card .pj-spark .sp-lab { font-size: 16px; }
 }
