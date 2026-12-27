@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;1,400&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 </head>
 <body>
 <nav class="topnav" aria-label="Main"><a class="brand" href="/">Suhaas Narayanan</a><div class="navlinks"><a href="/">Home</a><a href="/experience/">Experience</a><div class="navdrop is-current"><a href="/projects/" aria-current="page">Projects</a><button type="button" class="navdrop-btn" aria-expanded="false" aria-controls="navdrop-menu" aria-label="Show project pages"><svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="navdrop-menu" id="navdrop-menu"><span class="navdrop-h">Full write-ups</span><a href="/projects/premier-league/">Goals Scored in the Premier League</a><a href="/projects/maze/">Maze Therapeutics: Series E Investment</a><a href="/projects/katrina/">Hurricane Katrina's Impact on Employment</a><a href="/projects/chess-ratings/">My Chess Rating, 2009-2026</a><a class="navdrop-all" href="/projects/">All projects →</a></div></div><a href="/chess/">Chess</a></div></nav>
@@ -44,7 +44,7 @@
     <div class="section-label">The question</div>
     <h2>Is there a best of the best?</h2>
     <div class="prose">
-      <p>The top-level in sports such as the NBA, NFL, and Premier League pit the best players against each other. There's considerable money to scout and secure these players, as well as trades to get the best on one's team.</p>
+      <p>The top level in sports such as the NBA, NFL, and Premier League pits the best players against each other. There's considerable money to scout and secure these players, as well as trades to get the best on one's team.</p>
       <p>Are the best different from each other? What separates the best from the best? These are common questions for any sports fan, but it is also a key business problem. Do the Lakers trade for Doncic and give up Anthony Davis in return? Is Haaland truly better than other scorers, or is he like the rest of the Premier League?</p>
       <p>These questions are of heterogeneity, the differences between people. To look specifically at soccer, goals are key count data to investigate this.</p>
     </div>
@@ -54,17 +54,17 @@
     <div class="section-label">The data</div>
     <h2>570 players, one season</h2>
     <div class="prose">
-      <p>Count data is frequently modeled using the Poisson distribution, but there are some risks with that. The Negative Binomial Distribution accounts for hyper dispersion of data, a key concern in many real-life data sets.</p>
+      <p>Count data is frequently modeled using the Poisson distribution, but there are some risks with that. The Negative Binomial Distribution accounts for overdispersion in the data, a key concern in many real-life data sets.</p>
       <p>After modeling a few datasets, this soccer dataset proved to be the most interesting. Previous datasets used were accidents in explosive-making factories; NBA 2-point field goals, blocks, and steals; and other soccer data sets. These were either not fit well by NBD models or proved to be unwieldy (Giannis and Jokic score a lot of 2s).</p>
       <p>The data comes from Stathead FBref: Premier League, 2023-24 season, every player with at least one minute played. In terms of understanding the story, here are the building blocks.</p>
       <ul>
-        <li><b>Individual</b> = one soccer player (i.e., Haaland)</li>
-        <li><b>Observed individual behavior</b> = goals per individual (i.e., 27)</li>
+        <li><b>Individual</b> = one soccer player (e.g., Haaland)</li>
+        <li><b>Observed individual behavior</b> = goals per individual (e.g., 27)</li>
         <li><b>Lambda</b> = propensity for a player to score a certain amount of goals
           <ul><li>Haaland spins his Poisson wheel and scores 27 goals this season. Next season, he'll spin it again and may score 36 goals.</li></ul></li>
         <li><b>r</b> = measure of heterogeneity, key to the business problem
           <ul><li>High r (r &gt; 1) indicates homogeneity (everyone is the same)</li><li>Low r (r &lt; 1) indicates heterogeneity (people are different)</li></ul></li>
-        <li><b>Alpha</b> = shape parameter, no helpful insights</li>
+        <li><b>Alpha</b> = scale parameter, no helpful insights</li>
         <li><b>t</b> = time, minutes played</li>
       </ul>
     </div>
@@ -77,7 +77,7 @@
       <figcaption class="fig-note">One dot per player. Hover for names.</figcaption>
     </figure>
     <div class="prose">
-      <p>In the specific data, Haaland is at the top with an astonishing 27 goals given 2,552 minutes of game time, a significant 5 goals above the next best with a similar amount of game time. There are some efficient scorers, with Chris Wood scoring 14 goals in only 1,812 minutes of game time. This puts Haaland's production in vaulted territory. This seems to indicate at least Haaland is different from the riff raff, but what about a more general statement?</p>
+      <p>In the specific data, Haaland is at the top with an astonishing 27 goals given 2,552 minutes of game time, a significant 5 goals above the next best with a similar amount of game time. There are some efficient scorers, with Chris Wood scoring 14 goals in only 1,812 minutes of game time. This puts Haaland's production in rarefied territory. This seems to indicate at least Haaland is different from the riffraff, but what about a more general statement?</p>
     </div>
   </section>
 

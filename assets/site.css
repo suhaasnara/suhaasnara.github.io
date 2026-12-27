@@ -2,7 +2,7 @@
      brass is the shared accent between the two. Chart colors: --c1 green, --c2 brass, --c3 blue. */
   :root {
     --forest: #1f3a2e; --ink: #1c211e; --muted: #56605a; --accent: #2a6b4c;
-    --brass: #b08d57; --brass-text: #8a6a35; --brass-light: #cfb27e;
+    --brass: #b08d57; --brass-text: #7f6130; --brass-light: #cfb27e;
     --band: #f1f4f0; --line: #dde3dc; --white: #fcfcfa; --chess-navy: #13284a;
     --c1: #1e8458; --c2: #b8862f; --c3: #3d7cc4; --c1-soft: #a8cdb9;
     --serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;

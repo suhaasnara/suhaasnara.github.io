@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;1,400&family=Source+Sans+3:wght@400;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 </head>
 <body>
 <nav class="topnav" aria-label="Main"><a class="brand" href="/">Suhaas Narayanan</a><div class="navlinks"><a href="/">Home</a><a href="/experience/">Experience</a><div class="navdrop is-current"><a href="/projects/" aria-current="page">Projects</a><button type="button" class="navdrop-btn" aria-expanded="false" aria-controls="navdrop-menu" aria-label="Show project pages"><svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="navdrop-menu" id="navdrop-menu"><span class="navdrop-h">Full write-ups</span><a href="/projects/premier-league/">Goals Scored in the Premier League</a><a href="/projects/maze/">Maze Therapeutics: Series E Investment</a><a href="/projects/katrina/">Hurricane Katrina's Impact on Employment</a><a href="/projects/chess-ratings/">My Chess Rating, 2009-2026</a><a class="navdrop-all" href="/projects/">All projects →</a></div></div><a href="/chess/">Chess</a></div></nav>
@@ -47,7 +47,7 @@
       <h3>The question</h3>
       <p>The top level in sports pits the best players against each other, and there's considerable money to scout and secure them. Are the best different from each other? These are common questions for any sports fan, but it is also a key business problem. Do the Lakers trade for Doncic and give up Anthony Davis in return? Is Haaland truly better than other scorers, or is he like the rest of the Premier League?</p>
       <h3>What I did</h3>
-      <p>These are questions of heterogeneity, the differences between people. Goals are key count data to investigate this. Count data is frequently modeled using the Poisson distribution, but the Negative Binomial Distribution accounts for hyper dispersion of data, a key concern in many real-life data sets. I applied NBD models with varying time (minutes played) to the 2023-24 season, then looked at forwards and midfielders on their own. (Earlier datasets didn't make the cut. Giannis and Jokic score a lot of 2s.)</p>
+      <p>These are questions of heterogeneity, the differences between people. Goals are key count data to investigate this. Count data is frequently modeled using the Poisson distribution, but the Negative Binomial Distribution accounts for overdispersion in the data, a key concern in many real-life data sets. I applied NBD models with varying time (minutes played) to the 2023-24 season, then looked at forwards and midfielders on their own. (Earlier datasets didn't make the cut. Giannis and Jokic score a lot of 2s.)</p>
       <h3>What I found</h3>
       <p>Across the full dataset, a low r indicates high heterogeneity, meaning the soccer players are different from one another. But the forwards and midfielders subgroup revealed a higher r (greater than 1), meaning they're similar to each other. Pretty good years for a striker may be a lucky spin of the Poisson wheel. Haaland may still be better than everyone else, but on the whole, the top forwards and midfielders may be more similar to each other than different.</p>
       </div>
