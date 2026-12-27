@@ -354,9 +354,21 @@
   .pj-card .pj-w .pj-val { font-size: 20px; }
   .pj-card .pj-svg:not(.pj-w) .pj-ax, .pj-card .pj-spark .sp-lab { font-size: 14px; }
 }
-/* Projects page on a tablet: the figures run full width, so the labels need less help */
-@media (min-width: 441px) and (max-width: 720px) {
-  .proj-fig .pj-w .pj-ax { font-size: 13px; }
-  .proj-fig .pj-w .pj-val, .proj-fig .pj-w .mp-lab { font-size: 14px; }
-  .proj-fig .pj-svg:not(.pj-w) .pj-ax, .proj-fig .pj-svg:not(.pj-w) .pj-axl, .proj-fig .pj-svg:not(.pj-w) .pj-val { font-size: 12px; }
+/* One column on a large phone or tablet: the pictures run nearly full width, so the labels need less help */
+@media (min-width: 441px) and (max-width: 580px) {
+  .pj-svg:not(.pj-w) .pj-ax, .pj-svg:not(.pj-w) .pj-axl, .pj-spark .sp-lab { font-size: 10.5px; }
+  .pj-svg:not(.pj-w) .pj-val { font-size: 11px; }
+}
+@media (min-width: 581px) and (max-width: 720px) {
+  .pj-w .pj-ax { font-size: 12px; }
+  .pj-w .pj-val, .pj-w .mp-lab { font-size: 13px; }
+  .pj-svg:not(.pj-w) .pj-ax, .pj-svg:not(.pj-w) .pj-axl, .pj-spark .sp-lab { font-size: 8.5px; }
+  .pj-svg:not(.pj-w) .pj-val { font-size: 9px; }
+}
+/* Projects page between tablet and desktop: one wide column, so the figures are at their largest */
+@media (min-width: 721px) and (max-width: 900px) {
+  .proj-fig .pj-w .pj-ax { font-size: 9.5px; }
+  .proj-fig .pj-w .pj-val, .proj-fig .pj-w .mp-lab { font-size: 10.5px; }
+  .proj-fig .pj-svg:not(.pj-w) .pj-ax, .proj-fig .pj-svg:not(.pj-w) .pj-axl, .proj-fig .pj-spark .sp-lab { font-size: 6.5px; }
+  .proj-fig .pj-svg:not(.pj-w) .pj-val { font-size: 7px; }
 }
